@@ -1,0 +1,17 @@
+{
+  "name": "poe2-megabrain",
+  "displayName": "PoE2 Megabrain",
+  "version": "1.1.0",
+  "description": "Especialista em Path of Exile 2 em português: calcula builds com o Path of Building e responde sobre liga, craft, Atlas, farm e itens.",
+  "author": {
+    "name": "wesllyg3",
+    "url": "https://github.com/wesllyg3"
+  },
+  "repository": "https://github.com/wesllyg3/poe2-megabrain",
+  "license": "GPL-3.0-only",
+  "keywords": [
+    "path-of-exile-2",
+    "poe2",
+    "path-of-building"
+  ]
+}

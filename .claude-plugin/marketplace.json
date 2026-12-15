@@ -1,0 +1,15 @@
+{
+  "name": "poe2-megabrain-br",
+  "description": "PoE2 Megabrain para o Claude",
+  "owner": {
+    "name": "wesllyg3"
+  },
+  "plugins": [
+    {
+      "name": "poe2-megabrain",
+      "source": "./plugins/poe2-megabrain",
+      "version": "1.1.0",
+      "description": "Especialista em Path of Exile 2 em português: calcula builds com o Path of Building e responde sobre liga, craft, Atlas, farm e itens."
+    }
+  ]
+}
