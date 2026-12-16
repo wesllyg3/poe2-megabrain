@@ -1,5 +1,11 @@
 # Novidades
 
+## 1.2.0 (16/12/2026)
+
+- Anúncio da GGG de 16/12 na base, marcado como "anunciado" até sair em patch: ouro das tropas pela metade, Veteran e Elite, Hunting Grounds, uniques e mapas religados, mudanças de Shadow, Cyclone e Demon Magus.
+- Hotfixes 1 e 3 da 1.0.0b.
+- Corrigido: perder uma batalha não obriga a perder o exército. Dá para renascer e recuar.
+
 ## 1.1.0 (15/12/2026)
 
 Primeira versão como plugin.

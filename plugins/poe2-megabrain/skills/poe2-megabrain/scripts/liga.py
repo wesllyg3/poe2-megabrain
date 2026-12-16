@@ -52,6 +52,7 @@ def main():
         for k in ("forca", "vida", "dano"): tot[k] += int(q) * t.get(k, 0)
         tot["ouro"] += int(q) * (gold(t) or 0); elite |= bool(t.get("melhoria"))
     print(" | ".join(f"{k} {v}" for k, v in tot.items()))
+    print("ouro lido em 15/12/2026; a GGG anunciou em 16/12 que o custo no endgame cai pela metade: confira no jogo")
     if elite: print("ha tropa de elite: o ouro dela e so a melhoria, falta somar a tropa basica")
     print("a forca compara com a pedida na Mission; formacao e contras tambem decidem")
 

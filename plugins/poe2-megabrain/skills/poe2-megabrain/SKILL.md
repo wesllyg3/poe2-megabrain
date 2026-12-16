@@ -29,7 +29,7 @@ O mesmo conselho pode ser ótimo no nível 95 e péssimo no 40. Ao longo da conv
 
 | Assunto | Ferramenta |
 |---|---|
-| Liga, endgame, mecânica, mudança da 1.0, hotfix, runa, instilling, campanha, omen | `kb.py "termos em inglês" [--tipo liga,endgame,hotfix,mecanica,patch1.0,termo,runa,instilling,campanha,craft]` |
+| Liga, endgame, mecânica, mudança da 1.0, hotfix, runa, instilling, campanha, omen | `kb.py "termos em inglês" [--tipo liga,endgame,hotfix,anunciado,mecanica,patch1.0,termo,runa,instilling,campanha,craft]` |
 | Como jogar a liga, escolher facção, ordem das coisas | `references/liga.md` |
 | Tropas, contras, construções, força do exército | `liga.py tropas`, `liga.py contra "Beast, Undead"`, `liga.py construcoes Karui`, `liga.py exercito "10 Ezomyte Soldier"` |
 | Texto atual de gema, unique ou base | `pob.py gem "nome"` |
@@ -48,7 +48,7 @@ Termos de busca em inglês. Se a base não tiver, pesquise na web; não preencha
 
 ## Estar em dia
 
-A base vai até a 1.0.0b Hotfix 2 (15/12/2026). Na primeira pergunta de cada conversa que dependa de balanceamento, bug ou liga, pesquise se saiu algo depois ("Path of Exile 2 hotfix", "patch notes") e use a nota oficial mais nova; ela vence a base, o PoB e os guias. Diga a data do que usou quando fizer diferença.
+A base vai até a 1.0.0b Hotfix 3 (15/12/2026) e inclui o anúncio da GGG de 16/12/2026. O que aparece como `[anunciado]` no `kb.py` foi prometido, mas podia não estar no jogo: pesquise se já saiu e, sem confirmação, diga "anunciado". Na primeira pergunta de cada conversa que dependa de balanceamento, bug ou liga, pesquise se saiu algo depois ("Path of Exile 2 hotfix", "patch notes") e use a nota oficial mais nova; ela vence a base, o PoB e os guias. Diga a data do que usou quando fizer diferença.
 
 Preço nunca sai da memória: procure na hora e informe liga e data, ou diga que não conseguiu conferir. O que é "meta" também muda por semana: pesquise antes de chamar algo de melhor build.
 

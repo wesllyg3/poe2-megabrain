@@ -8,6 +8,8 @@ O que rende muda a cada semana e a cada hotfix. Pesquise antes de recomendar e d
 - **Boss rush** e **Ritual:** exigem dano em alvo único; Ritual depende de sorte.
 - **Evitar no começo:** Delirium com personagem novo e craft de waystone ou tablet para vender.
 
+- **Pode mudar o retrato:** a GGG anunciou em 16/12 Hunting Grounds melhores, mais ouro nas Missions, 10 mapas novos e uniques que estavam desligados. Silver Wolves Heirloom não está dropando. Veja `kb.py "hunting ground" --tipo anunciado` e confira se já saiu.
+
 ## Como aconselhar
 
 1. Pergunte, se não souber, o tier de mapa que ele faz com folga e se a build é rápida ou forte em boss. Isso decide mais que o ranking.

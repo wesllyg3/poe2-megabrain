@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Busca local de mecanicas, mudancas da 1.0, termos, runas, instilling, campanha e craft (textos em ingles).
-  python kb.py "deflection evasion" [--tipo liga,endgame,hotfix,mecanica,patch1.0,termo,runa,instilling,campanha,craft] [--n 6] [--completo]
+  python kb.py "deflection evasion" [--tipo liga,endgame,hotfix,anunciado,mecanica,patch1.0,termo,runa,instilling,campanha,craft] [--n 6] [--completo]
   python kb.py pt "Chaos Orb"      nome em portugues no poe2db (precisa de internet)"""
 import gzip, html, json, re, sys, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 DB = Path(__file__).resolve().parent.parent / "data/kb.json.gz"
 # quando a relevancia empata, regra de mecanica e nota de patch valem mais que glossario
-PESO = {"mecanica": 1.3, "patch1.0": 1.2, "craft": 1.1, "liga": 1.5, "endgame": 1.5, "hotfix": 1.4}
+PESO = {"mecanica": 1.3, "patch1.0": 1.2, "craft": 1.1, "liga": 1.5, "endgame": 1.5, "hotfix": 1.4, "anunciado": 1.4}
 words = lambda s: re.findall(r"[a-z0-9']+", s.lower())
 stem = lambda w: w[:-1] if len(w) > 3 and w.endswith("s") and not w.endswith("ss") else w
 

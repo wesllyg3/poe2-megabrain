@@ -12,11 +12,20 @@ Começou em 11/12/2026 com o lançamento. Números de tropas e construções: `l
 
 ## Batalhas
 
-- Compare a força pedida pela Mission com a sua (`liga.py exercito`). Tropa morta não volta: não entre no limite se for usar o exército logo depois.
+- Compare a força pedida pela Mission com a sua (`liga.py exercito`). Tropa morta não volta, mas perder a batalha não obriga a perder o exército: renasça no checkpoint e recue.
 - Ordem de prioridade: força suficiente, depois contras (`liga.py contra`), depois posição.
 - Adjacente é só frente, trás e lados; diagonal não conta. Alinhado é a linha ou coluna inteira.
 - Ponha suportes atrás ou ao lado de corpo a corpo, escudos contra linhas de arqueiros e casters, e quebre cedo a linha Vampiric: cada uma fortalece as outras.
 - O jogador decide a luta: mate você os suportes e casters inimigos, depois o chefe.
+
+## Anunciado em 16/12/2026
+
+A GGG prometeu para os dias seguintes; até a 1.0.0b Hotfix 3 nada disso estava nos patch notes. Detalhes: `kb.py "..." --tipo anunciado`.
+
+- Ouro de comprar e melhorar tropas no endgame cai pela metade, e cada Mission de endgame ganha um cache de ouro no fim. Até confirmar que entrou, sugira adiar compras grandes de tropa.
+- Tropas Veteran (+50% de força) e Elite (+100%) nos Recruitment Outposts do Atlas. São diferentes das tropas que a fortaleza melhora e que o `liga.py` chama de elite.
+- Sevira's Castle: os vampiros inimigos deixam de se fortalecer entre si, e surge um botão Retreat.
+- Hunting Grounds dos Sanguar com recompensas bem melhores, incluindo amuletos exclusivos e o Bat Idol.
 
 ## Supplies (Mantimentos)
 
