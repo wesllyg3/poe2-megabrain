@@ -18,14 +18,16 @@ Começou em 11/12/2026 com o lançamento. Números de tropas e construções: `l
 - Ponha suportes atrás ou ao lado de corpo a corpo, escudos contra linhas de arqueiros e casters, e quebre cedo a linha Vampiric: cada uma fortalece as outras.
 - O jogador decide a luta: mate você os suportes e casters inimigos, depois o chefe.
 
-## Anunciado em 16/12/2026
+## O que mudou na 1.0.0c (16/12/2026)
 
-A GGG prometeu para os dias seguintes; até a 1.0.0b Hotfix 3 nada disso estava nos patch notes. Detalhes: `kb.py "..." --tipo anunciado`.
+Detalhes: `kb.py "1.0.0c troops" --tipo hotfix`.
 
-- Ouro de comprar e melhorar tropas no endgame cai pela metade, e cada Mission de endgame ganha um cache de ouro no fim. Até confirmar que entrou, sugira adiar compras grandes de tropa.
-- Tropas Veteran (+50% de força) e Elite (+100%) nos Recruitment Outposts do Atlas. São diferentes das tropas que a fortaleza melhora e que o `liga.py` chama de elite.
-- Sevira's Castle: os vampiros inimigos deixam de se fortalecer entre si, e surge um botão Retreat.
-- Hunting Grounds dos Sanguar com recompensas bem melhores, incluindo amuletos exclusivos e o Bat Idol.
+- Recrutar e melhorar tropa no endgame custa **metade do ouro**, e toda Mission de endgame termina com um cache de ouro para o dono do mapa.
+- **Veteran** (+50% de força) e **Elite** (+100%) aparecem nos Recruitment Outposts do Atlas. São diferentes das tropas que a fortaleza melhora e que o `liga.py` chama de elite.
+- Supplies aparecem no mapa ao matar o boss e ao achar checkpoints.
+- A Mission que pede arma de cerco agora avisa antes.
+
+**Anunciado e ainda fora da 1.0.0c** (`--tipo anunciado`): vampiros do Sevira's Castle sem bônus entre si, botão Retreat e Hunting Grounds dos Sanguar com recompensas melhores.
 
 ## Supplies (Mantimentos)
 
@@ -33,6 +35,7 @@ Construção custa **Supplies**; tropa custa **ouro**. Missions também gastam S
 
 - **Campanha:** caches guardados (ícone de espada e escudo, carroça quebrada). Para repetir uma área, Ctrl+clique no waypoint e instância nova.
 - **Endgame:** mapas do Atlas marcados "War Supplies" são a fonte prioritária; os mapas comuns também têm estoque guardado. Uma tabela da comunidade (poe2tools.wiki, sem dizer a unidade nem a fonte) mostra o fator de Supplies subindo com o tier: 2051 no T1, 2816 no T8, 3713 no T11, 6119 no T15, 7062 no T16. Use como tendência, não como valor por mapa.
+- **Em grupo:** até o fim do Act 5 todos recebem o valor cheio do baú; depois, quem não é dono da área recebe metade.
 - **Não confirmado:** se commanders trazem Supplies. Os guias só dizem que trazem os itens e ficam com o ouro.
 
 ## Facções
@@ -56,7 +59,7 @@ Ajude a escolher pelo jeito de jogar: quer opções e facilidade contra Undead (
 - Faça **antes** do resto do craft. Item que já tem Fractured não aceita Forgemark, então marque tudo de uma vez.
 - Material por peça: Iron (arma e aljava), Hide (armadura e cinto), Gold (amuleto e anel), Raw Bloodstone (jewel).
 - Básico só até ilvl 64; Greater garante nível de mod 35 e Perfect, 50. Guarde Perfect para base boa.
-- Crimson Copper, Leather e Silver sobem 1 tier de um mod que você quer manter, até ilvl 35: use na campanha, não guarde.
+- Sanguar Resin, Thread e Oil (até a 1.0.0b: Crimson Copper, Leather e Silver) sobem 1 tier de um mod que você quer manter, até ilvl 35: use na campanha, não guarde.
 - Bloodvials trocam um **sufixo** por um exclusivo, no máximo um por item.
 
 ## Não confirmado

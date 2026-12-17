@@ -8,7 +8,8 @@ O que rende muda a cada semana e a cada hotfix. Pesquise antes de recomendar e d
 - **Boss rush** e **Ritual:** exigem dano em alvo único; Ritual depende de sorte.
 - **Evitar no começo:** Delirium com personagem novo e craft de waystone ou tablet para vender.
 
-- **Pode mudar o retrato:** a GGG anunciou em 16/12 Hunting Grounds melhores, mais ouro nas Missions, 10 mapas novos e uniques que estavam desligados. Silver Wolves Heirloom não está dropando. Veja `kb.py "hunting ground" --tipo anunciado` e confira se já saiu.
+- **Mudou depois desse retrato (1.0.0c, 16/12):** 10 mapas novos, cache de ouro nas Missions, tropas pela metade do preço, Thunderstep dropando e commanders trazendo Verisium Alloys com Expedition Tablets.
+- **Ainda não saiu:** Hunting Grounds melhores e outros uniques desligados (`kb.py "hunting ground" --tipo anunciado`). Silver Wolves Heirloom não está dropando.
 
 ## Como aconselhar
 

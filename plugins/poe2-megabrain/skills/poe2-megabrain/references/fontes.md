@@ -4,7 +4,7 @@ Em ordem de confiança:
 
 1. Notas de patch e hotfix da GGG (pathofexile2.com, pathofexile.com). Mudam depois de publicadas: use a versão mais recente.
 2. Dados do jogo: `pob.py gem` (dados do PoB instalado), a árvore oficial em github.com/grindinggear/poe2-skilltree-export e o poe2db.tw (português em poe2db.tw/pt/Nome_Com_Underline).
-3. `kb.py`: base local até a 1.0.0b Hotfix 3, com a fonte de cada mecânica indicada.
+3. `kb.py`: base local até a 1.0.0c Hotfix, com a fonte de cada mecânica indicada.
 4. poe2wiki.net, Maxroll, Mobalytics, poebuilds.cc: boas para conceito e guias; confira a data.
 5. Vídeos e Reddit: relato, não prova.
 

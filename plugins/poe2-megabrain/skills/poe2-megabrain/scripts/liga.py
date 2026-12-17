@@ -31,7 +31,7 @@ def main():
         key = {"custo": lambda t: -(gold(t) or 1e9), "valor": val}.get(a.ordem, lambda t: t.get(a.ordem, 0))
         r = sorted((t for t in T if ok(t) and a.busca.lower() in txt(t)), key=key, reverse=True)
         for t in r: print(show(t))
-        print(f"{len(r)} tropas"); return
+        print(f"{len(r)} tropas | ouro de antes da 1.0.0c: no endgame, divida por 2"); return
     if a.cmd == "contra":
         for tag in (x.strip() for x in a.arg.split(",") if x.strip()):
             s = re.sub(r"s$", "", tag.lower())
@@ -52,7 +52,7 @@ def main():
         for k in ("forca", "vida", "dano"): tot[k] += int(q) * t.get(k, 0)
         tot["ouro"] += int(q) * (gold(t) or 0); elite |= bool(t.get("melhoria"))
     print(" | ".join(f"{k} {v}" for k, v in tot.items()))
-    print("ouro lido em 15/12/2026; a GGG anunciou em 16/12 que o custo no endgame cai pela metade: confira no jogo")
+    print(f"o ouro acima e de antes da 1.0.0c; no endgame caiu pela metade, cerca de {tot['ouro'] // 2}")
     if elite: print("ha tropa de elite: o ouro dela e so a melhoria, falta somar a tropa basica")
     print("a forca compara com a pedida na Mission; formacao e contras tambem decidem")
 
