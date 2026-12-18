@@ -1,5 +1,9 @@
 # Novidades
 
+## 1.3.1 (18/12/2026)
+
+Hotfixes 2 a 5 da 1.0.0c: força mínima do exército inimigo (1800), bosses de Civil Contentment, Cradle of Blood 1x por segundo, Cyclone com chilled ground e correções do boss final do Act 6.
+
 ## 1.3.0 (16/12/2026)
 
 Base atualizada para a **1.0.0c** e o hotfix dela.

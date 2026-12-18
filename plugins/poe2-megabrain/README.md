@@ -2,7 +2,7 @@
 
 Um especialista em **Path of Exile 2** para conversar em português no Claude. Você pergunta como perguntaria a um amigo que joga muito, e ele confere antes de responder: calcula com o Path of Building, consulta dados do jogo ou pesquisa na web.
 
-Feito para a 1.0 e a liga **Conquerors of Wraeclast**. Base de dados até a **1.0.0c Hotfix (16/12/2026)**.
+Feito para a 1.0 e a liga **Conquerors of Wraeclast**. Base de dados até a **1.0.0c Hotfix 5 (17/12/2026)**.
 
 ## O que ele faz
 
